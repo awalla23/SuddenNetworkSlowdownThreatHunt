@@ -37,7 +37,7 @@ ___
 
 I logged into the suspect computer and observed the PowerShell script that was used to conduct the port scan.
 
-
+![image alt](https://github.com/awalla23/SuddenNetworkSlowdownThreatHunt/blob/e0b47acd864f25a6e79eb3659d2502d87e4b1b65/Screenshot%202025-10-30%20122827.png)
 
 
 
