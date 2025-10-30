@@ -50,7 +50,7 @@ We observed that the port scan script was launched by the “SYSTEM” account, 
 ___
 
 
-The malware scan produced no results, so out of caution we kept the device isolated and put in a ticket to have it reimaged/rebuilt.
+The malware scan produced no results, so out of caution we kept the device isolated and submit a ticket to have it reimaged/rebuilt.
 
 
 ___
