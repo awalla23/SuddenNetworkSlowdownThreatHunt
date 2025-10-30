@@ -3,6 +3,7 @@ The server team has noticed a significant network performance degradation on som
 Timeline Summary and Findings:
 Multiple targets were found failing connections against 10.0.0.5, with the most failed connections coming from “salehsalehvm” and “awl4114awl-mde”
 
+![image alt](https://github.com/awalla23/SuddenNetworkSlowdownThreatHunt/blob/6a761be7beb699a8eb820023c7781178f09a0f14/Screenshot%202025-10-30%20120020.png)
 ___
 
 After observing failed connection requests from our suspected hosts (10.0.0.30, 10.0.0.145) in chronological order, I noticed a port scan was taking place due to the sequential order of the ports. There were several port scans being conducted, seemingly at random intervals.
